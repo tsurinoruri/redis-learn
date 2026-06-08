@@ -6,6 +6,7 @@ import com.example.demmmo.domain.db.ProductEntity;
 import com.example.demmmo.domain.service.DbProductService;
 import com.example.demmmo.domain.service.ManualCachingProductService;
 import com.example.demmmo.domain.service.ProductService;
+import com.example.demmmo.domain.service.SpringAnnotationCachingProductService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.HttpStatus;
